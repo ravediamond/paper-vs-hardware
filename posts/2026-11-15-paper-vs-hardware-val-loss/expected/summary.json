@@ -1,0 +1,34 @@
+{
+ "act": {
+  "rho": -0.91,
+  "paper_rho": -0.88,
+  "n_ckpts": 20,
+  "gap": 0.03
+ },
+ "smolvla": {
+  "rho": -0.69,
+  "paper_rho": -0.68,
+  "n_ckpts": 20,
+  "gap": 0.01
+ },
+ "dp_trim": {
+  "rho": -0.49,
+  "paper_rho": -0.48,
+  "n_ckpts": 10,
+  "gap": 0.01
+ },
+ "dp_untrim": {
+  "rho": -0.44,
+  "paper_rho": -0.23,
+  "n_ckpts": 20,
+  "gap": 0.21
+ },
+ "pi05": {
+  "rho": -0.87,
+  "paper_rho": -0.55,
+  "n_ckpts": 6,
+  "gap": 0.32
+ },
+ "lines_within": 3,
+ "lines": 5
+}

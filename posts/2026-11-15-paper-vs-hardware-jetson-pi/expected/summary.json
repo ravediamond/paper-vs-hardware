@@ -1,0 +1,11 @@
+{
+ "vlacpp_pi05_ms": 743.0,
+ "eagle_default_ms": 569.2,
+ "eagle_persistent_ms": 594.6,
+ "ratio_default": 1.31,
+ "ratio_persistent": 1.25,
+ "bar_ratio": 3,
+ "bar_ms": 247.7,
+ "smolvla_vlacpp_ms": 238,
+ "smolvla_ratio": 2.39
+}
