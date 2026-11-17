@@ -1,0 +1,216 @@
+{
+ "rows": {
+  "R10_frozen": {
+   "k": 33,
+   "n": 50,
+   "pct": 66,
+   "wilson": [
+    52.153568541482855,
+    77.56323036493895
+   ],
+   "mean_max_cov": 0.9396792650782853,
+   "tts_median": 15.9,
+   "tts_mean": 17.439393939393938,
+   "d": 0
+  },
+  "R10_real": {
+   "k": 5,
+   "n": 50,
+   "pct": 10,
+   "wilson": [
+    4.347512399157111,
+    21.36049033478839
+   ],
+   "mean_max_cov": 0.5866796174871071,
+   "tts_median": 24.1,
+   "tts_mean": 23.8,
+   "d": 9
+  },
+  "R25_frozen": {
+   "k": 32,
+   "n": 50,
+   "pct": 64,
+   "wilson": [
+    50.140762010301955,
+    75.86143703281711
+   ],
+   "mean_max_cov": 0.9516344361905243,
+   "tts_median": 16.15,
+   "tts_mean": 17.271875,
+   "d": 0
+  },
+  "R25_real": {
+   "k": 1,
+   "n": 50,
+   "pct": 2,
+   "wilson": [
+    0.35391680889764604,
+    10.495686471836953
+   ],
+   "mean_max_cov": 0.30232946701950186,
+   "tts_median": 29.0,
+   "tts_mean": 29.0,
+   "d": 22
+  },
+  "R100_frozen": {
+   "k": 28,
+   "n": 50,
+   "pct": 56,
+   "wilson": [
+    42.30578680014353,
+    68.83801278976466
+   ],
+   "mean_max_cov": 0.9569800421258771,
+   "tts_median": 17.5,
+   "tts_mean": 18.121428571428574,
+   "d": 0
+  },
+  "R100_real": {
+   "k": 0,
+   "n": 50,
+   "pct": 0,
+   "wilson": [
+    0.0,
+    7.135003417431873
+   ],
+   "mean_max_cov": 0.07781364274181594,
+   "tts_median": null,
+   "tts_mean": null,
+   "d": 85
+  }
+ },
+ "latency": {
+  "R10": {
+   "row": "R10",
+   "kind": "ddim",
+   "steps": 10,
+   "p50_ms": 851.7389659537002,
+   "p99_ms": 855.1129666657653,
+   "n": 200,
+   "warmup": 20,
+   "peak_gpu_mb": 1097.92529296875,
+   "dt_s": 0.1,
+   "fps": 10
+  },
+  "R25": {
+   "row": "R25",
+   "kind": "ddim",
+   "steps": 25,
+   "p50_ms": 2104.2965915985405,
+   "p99_ms": 2107.1051361667924,
+   "n": 200,
+   "warmup": 20,
+   "peak_gpu_mb": 1097.92529296875,
+   "dt_s": 0.1,
+   "fps": 10
+  },
+  "R100": {
+   "row": "R100",
+   "kind": "ddpm",
+   "steps": 100,
+   "p50_ms": 8416.294298018329,
+   "p99_ms": 8714.949928543065,
+   "n": 200,
+   "warmup": 20,
+   "peak_gpu_mb": 1097.92529296875,
+   "dt_s": 0.1,
+   "fps": 10
+  }
+ },
+ "order": {
+  "frozen": [
+   "R10",
+   "R25",
+   "R100"
+  ],
+  "real": [
+   "R10",
+   "R25",
+   "R100"
+  ]
+ },
+ "pairs": {
+  "R10_vs_R25": {
+   "frozen_diff_pts": 2,
+   "real_diff_pts": 8,
+   "reversed": false,
+   "mcnemar_frozen": {
+    "a_only": 9,
+    "b_only": 8,
+    "p": 1.0
+   },
+   "mcnemar_real": {
+    "a_only": 4,
+    "b_only": 0,
+    "p": 0.125
+   }
+  },
+  "R10_vs_R100": {
+   "frozen_diff_pts": 10,
+   "real_diff_pts": 10,
+   "reversed": false,
+   "mcnemar_frozen": {
+    "a_only": 14,
+    "b_only": 9,
+    "p": 0.4048728942871094
+   },
+   "mcnemar_real": {
+    "a_only": 5,
+    "b_only": 0,
+    "p": 0.0625
+   }
+  },
+  "R25_vs_R100": {
+   "frozen_diff_pts": 8,
+   "real_diff_pts": 2,
+   "reversed": false,
+   "mcnemar_frozen": {
+    "a_only": 12,
+    "b_only": 8,
+    "p": 0.5034446716308594
+   },
+   "mcnemar_real": {
+    "a_only": 1,
+    "b_only": 0,
+    "p": 1.0
+   }
+  }
+ },
+ "L1": {
+  "reversed_pairs": [],
+  "reversed_significant": [],
+  "verdict": "rankings held on this rig"
+ },
+ "L2": {
+  "R10": {
+   "point_pts": -56.00000000000001,
+   "ci_pts": [
+    -70.0,
+    -40.0
+   ],
+   "label": true
+  },
+  "R25": {
+   "point_pts": -62.0,
+   "ci_pts": [
+    -76.0,
+    -48.0
+   ],
+   "label": true
+  },
+  "R100": {
+   "point_pts": -56.00000000000001,
+   "ci_pts": [
+    -68.0,
+    -42.0
+   ],
+   "label": true
+  }
+ },
+ "L2_verdict": "latency matters on the Orin",
+ "exploratory_R100D_frozen": {
+  "n": 50,
+  "k": 28,
+  "pct": 56.0
+ }
+}

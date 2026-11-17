@@ -1,0 +1,7 @@
+{
+ "card_success_pct": 65.4,
+ "measured_pct": 56.0,
+ "n": 50,
+ "within_10": true,
+ "source": "~/.cache/huggingface/hub/models--lerobot--diffusion_pusht/snapshots/84a7c23178445c6bbf7e1a884ff497017910f653/README.md line 57, Ours column, 500 episodes"
+}

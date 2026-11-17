@@ -1,0 +1,12 @@
+power: profile=MAXN_SUPER paris=2026-11-16 02:28 window=open
+^ before latency R10
+power: profile=MAXN_SUPER paris=2026-11-16 02:32 window=open
+^ after latency R10
+power: profile=MAXN_SUPER paris=2026-11-16 02:32 window=open
+^ before latency R25
+power: profile=MAXN_SUPER paris=2026-11-16 02:40 window=open
+^ after latency R25
+power: profile=MAXN_SUPER paris=2026-11-16 02:40 window=open
+^ before latency R100
+power: profile=MAXN_SUPER paris=2026-11-16 03:11 window=open
+^ after latency R100
