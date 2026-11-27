@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/20/the-input-format-did-the-work/
 
+Split: not stated in this folder ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 Flora-Rewarder-27B flags 8/8 failures at 2/42 successes (AUROC 1.00); with the same input, Qwen3.5-27B passes too (7/8 at 2/42), Qwen3.5-9B and Gemini 3.8 Flash fail.

@@ -19,7 +19,7 @@ import argparse, json, os, sys, time
 from pathlib import Path
 import numpy as np
 
-SPLITS = Path(__file__).resolve().parent.parent / "gawm" / "splits"   # same fixed splits as WS-168
+SPLITS = Path(__file__).resolve().parent.parent / "splits"   # same fixed splits as WS-168
 CAMS = ("top", "wrist")
 MEAN, STD = (0.485, 0.456, 0.406), (0.229, 0.224, 0.225)
 CKPT_URL = "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitl_dist_vitG_384.pt"

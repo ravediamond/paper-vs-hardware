@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-dino-wm/
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 A predictor on frozen DINOv2-S patches (W2) encodes the arm well (pose R² 0.92) but fails G1b (best-val 0.55-0.61 < 0.8); the retrain W2′ reproduces W2 (R² 0.9193, open loop / copy-last 0.633).

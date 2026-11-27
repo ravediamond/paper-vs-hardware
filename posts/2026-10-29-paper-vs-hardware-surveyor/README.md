@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/29/paper-vs-hardware-surveyor/
 
+Split: none; uses the policy-rollout dataset, not the demonstrations ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 SURVEYOR (NeurIPS 2026 workshop; anonymous submission, simulation only: PushT, Reacher, OGBench-Cube, Two-Room)

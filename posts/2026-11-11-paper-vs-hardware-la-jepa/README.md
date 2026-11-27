@@ -4,6 +4,10 @@ Post: https://shissorobotics.com/blog/2026/11/11/paper-vs-hardware-la-jepa/
 
 Paper's claim: partly tested. On this rig: unclear.
 
+Split: index split, episodes 0 to 171 / 172 to 181 ([SPLITS.md](../../SPLITS.md)). The 10 held-out episodes share their layouts with the training episodes, so this measures generalisation within seen layouts.
+
+Baseline smolvla-so101-bowls-020000 was trained on all 182 episodes; its number on this split is in-sample.
+
 The authors' repository (mt-clemente/lajepa) had no commits on 2026-11-06 and 2026-11-07, so the model, the feature store, the trainer and the evaluation here are my implementation from the paper (section 3, Appendix B, Tables 9, 10, 15 and 16). Every choice the paper leaves open is a numbered row in the notes of the work-stack item, not in a bar. The policy has 80.2 M trainable parameters (`expected/runs/full_s0/run.json`, key `params`), against 0.10 B in the paper's Table 16, and trains on stored V-JEPA 2.1 ViT-L features without augmentation or LoRA, which is the paper's design-study variant and not its final recipe.
 
 What is here:

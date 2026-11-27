@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/30/paper-vs-hardware-horizon-depth/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 Yang et al. (arXiv 2610.32102): with long open-loop commitment, cutting a flow-matching VLA's Euler steps from 10 to 2

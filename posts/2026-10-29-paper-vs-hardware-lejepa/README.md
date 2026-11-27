@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/29/paper-vs-hardware-lejepa/
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 Klindt, LeCun, Balestriero (arXiv 2605.26379): a SIGReg JEPA recovers the true latent state, and recovers it unevenly

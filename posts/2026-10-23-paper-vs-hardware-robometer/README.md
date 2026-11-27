@@ -5,6 +5,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/16/judging-a-rollout-the-zero-false-positive-rule/
 - https://shissorobotics.com/blog/2026/10/26/audit-your-labels-where-they-matter/
 
+Split: none; uses the policy-rollout dataset, not the demonstrations ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com result 7.
 
 ## Claim

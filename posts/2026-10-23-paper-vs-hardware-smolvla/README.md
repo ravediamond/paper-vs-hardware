@@ -4,6 +4,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/01/smolvla-4x-faster-on-jetson-with-vlacpp/
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-smolvla/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com result 1.
 
 ## Claim

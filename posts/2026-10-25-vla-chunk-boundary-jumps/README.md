@@ -4,6 +4,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/25/vla-chunk-boundary-jumps/
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-real-time-chunking/
 
+Split: not stated in this folder ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com result 1, second sentence.
 
 ## Claim

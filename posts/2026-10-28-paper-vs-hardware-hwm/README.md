@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/28/paper-vs-hardware-hwm/
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 Zhang et al. (CoRL 2026, arXiv 2604.03208), Fig. 6: on held-out data the low-level world model has the lower latent

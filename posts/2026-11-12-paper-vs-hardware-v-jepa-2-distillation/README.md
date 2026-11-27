@@ -4,6 +4,8 @@ Post: https://shissorobotics.com/blog/2026/11/12/paper-vs-hardware-v-jepa-2-dist
 
 Paper's claim: not tested. On this rig: unclear.
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 The model is V-JEPA 2 (Assran et al., arXiv 2506.09985). Its paper makes no claim about shrinking it, so the question here is mine: if a 192-dimensional student (the encoder of my SO-101 world model, W1) is trained to regress the frozen V-JEPA 2 ViT-L latent of the same frames, does it carry more beyond-state information than W1 trained from scratch, and more than a student trained the same way on a randomly initialised ViT-L of the same shape? The bar (B1) needs both; the latency bar (B2) is at most twice W1's.
 
 What is here:

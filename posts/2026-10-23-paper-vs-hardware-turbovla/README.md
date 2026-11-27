@@ -4,6 +4,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/08/turbovla-a-policy-that-ignored-its-instruction/
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-turbovla/
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com result 3.
 
 ## Licence of the checkpoint

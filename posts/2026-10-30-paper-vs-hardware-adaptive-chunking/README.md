@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/30/paper-vs-hardware-adaptive-chunking/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 **Claim tested.** Adaptive Action Chunking (Liang et al., CVPR 2026, arXiv 2604.04161) picks each chunk's length from
 the entropy of N sampled chunks: chunks get longer where the policy is confident (transport) and shorter where it is
 not (grasp), which cuts the jump at chunk boundaries, for a cost that a batched sampler keeps small.

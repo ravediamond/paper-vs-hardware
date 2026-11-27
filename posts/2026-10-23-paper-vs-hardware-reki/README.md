@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-reki/
 
+Split: none; uses the policy-rollout dataset, not the demonstrations ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 REKI's oscillation metric on the 69 published rollouts: 14/69 = 20.3 % oscillate, 6/25 failures (24 %) and 8/44 successes (18.2 %). The G12 latency gate is void (see the voided-gates folder).

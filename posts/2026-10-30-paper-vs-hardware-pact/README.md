@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/30/paper-vs-hardware-pact-vla/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 PACT-VLA (Zhu et al., arXiv 2610.28019) samples several action chunks and picks the one whose flow-matching residual

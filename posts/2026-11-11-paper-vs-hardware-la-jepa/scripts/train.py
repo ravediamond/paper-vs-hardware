@@ -16,7 +16,7 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lajepa import Cfg, LaJEPA, n_params
 
-SPLITS = Path(__file__).resolve().parent.parent / "gawm" / "splits"
+SPLITS = Path(__file__).resolve().parent.parent / "splits"
 CAMS = ("top", "wrist")
 
 

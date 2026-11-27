@@ -4,6 +4,10 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/08/vla-jepa-for-10-dollars-and-why-reranking-is-a-no-go/
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-vla-jepa/
 
+Split: none, numbers on training data ([SPLITS.md](../../SPLITS.md))
+
+The VLA-JEPA checkpoint was trained on all 182 episodes; its number on this split is in-sample.
+
 ## Claim
 
 VLA-JEPA fine-tuned for ~$9.7 scores 9/10 on the arm (355 ms per chunk). H0: picking the best of 8 action samples would reach 0.76 of a random pick's error (null 0.92) and costs 1.84x (643 vs 349 ms): no-go.

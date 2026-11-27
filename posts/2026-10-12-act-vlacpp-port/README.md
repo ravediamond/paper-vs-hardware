@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/12/porting-act-to-vlacpp/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 ACT runs in vla.cpp (merged upstream as #38); the PyTorch ACT checkpoint scores 9/10 on the Orin NX gate.

@@ -5,6 +5,8 @@ failure detector on ArmnetBench (`armnet/armnetbench_v01_lerobot_so101` @ `1db69
 69 bowls rollouts (`ravediamond/so101-bowls-policy-rollouts` @ `bad1c8e`). Protocol frozen before any score
 (`scripts/TOPREWARD_PROTOCOL.md`).
 
+Split: not stated in this folder ([SPLITS.md](../../SPLITS.md))
+
 | | within-policy AUROC | 95 % CI |
 |---|---|---|
 | TOPReward (8B) | 0.661 | 0.631–0.692 |

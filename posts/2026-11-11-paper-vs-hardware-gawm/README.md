@@ -4,6 +4,8 @@ Post: https://shissorobotics.com/blog/2026/11/11/paper-vs-hardware-gawm/
 
 Paper's claim: partly tested. On this rig: unclear.
 
+Split: index split, episodes 0 to 171 / 172 to 181 ([SPLITS.md](../../SPLITS.md)). The 10 held-out episodes share their layouts with the training episodes, so this measures generalisation within seen layouts.
+
 The authors' repository (gaoxiang12/ga-wm at `662e6d5c81194248156d139089716f3addcbc7ca`) releases the model and its inference code but no trainer
 ("Training: Coming soon"). The trainer, the data loader and the "w/o world model" variant here are mine, so this is the authors' model trained my way,
 not their training recipe.

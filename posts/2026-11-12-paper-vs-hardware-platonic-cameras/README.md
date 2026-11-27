@@ -4,6 +4,8 @@ Post: https://shissorobotics.com/blog/2026/11/12/paper-vs-hardware-platonic-came
 
 Paper's claim: partly tested. On this rig: unclear.
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 The paper is "Proving and Improving the Platonic Representation Hypothesis with JEPAs" (Balestriero and LeCun, arXiv 2610.39302). It proves that joint-embedding predictive models trained separately on good views of one scene learn the same representation up to one rotation, that misalignment is bounded when the views are bad, and it leaves action-conditioned predictors outside the theorem. My SO-101 has a top camera and a wrist camera on one scene. I trained single-camera encoders on 157 episodes of bowl pours, with the recipe of my own world model (ViT-Tiny, 192-dimensional latent), and measured how well the two cameras' latents agree (mutual 10-nearest-neighbour overlap on 25 held-out episodes, 95 % episode-bootstrap intervals), against a bad-view control (two random crops of the top camera) and an upper anchor (two seeds of the top camera). Because the authors' code was not used (my own encoder-only trainer), the claim line is "partly tested" at most.
 
 What is here:

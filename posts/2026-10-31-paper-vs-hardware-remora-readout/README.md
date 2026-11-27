@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/31/paper-vs-hardware-remora/
 
+Split: G15 dev / test of the 69 rollouts ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 REMORA (Wang, Niu, Zhu et al., *Tracking Task Progress Through Errors and Recovery*, arXiv 2610.39125) tracks task

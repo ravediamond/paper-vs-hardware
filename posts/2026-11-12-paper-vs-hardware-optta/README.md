@@ -4,6 +4,8 @@ Post: https://shissorobotics.com/blog/2026/11/12/paper-vs-hardware-optta/
 
 Paper's claim: partly tested. On this rig: unclear.
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 The paper is "Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation" (Mete, Kalathil, Kumar; arXiv 2610.35636). I found no released OpTTA code or checkpoint, so the OpTTA and AdaJEPA here are my implementation from the paper's Algorithm 1, Equations 6 to 8 and Appendix A.1 Table 3 (`scripts/optta_pusht.py`). The public parts used are the LeWM model code, the PushT environment and the official `quentinll/lewm-pusht` checkpoint (commits in `PROTOCOL.md` section 7).
 
 What is here:

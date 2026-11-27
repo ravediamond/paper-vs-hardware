@@ -3,6 +3,8 @@
 Posts:
 - https://shissorobotics.com/blog/2026/10/29/vla-jepa-surprise-robot-day/
 
+Split: none used (latency or arm work) ([SPLITS.md](../../SPLITS.md))
+
 ## Claim
 
 The question (frozen 2026-10-25, before the robot day): does VLA-JEPA's own world-model surprise warn before a failure

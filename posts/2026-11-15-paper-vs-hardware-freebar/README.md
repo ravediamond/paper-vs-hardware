@@ -6,3 +6,6 @@ Numbers behind the post `2026-11-15-paper-vs-hardware-freebar` on the Shisso sit
 Policy `ravediamond/smolvla_2026-09-24_14-34-40` at c1d76f6, 20 episodes, delays 8, 12, 20, episode bootstrap with 2,000 resamples and seed 0.
 GPU cost: $0 (Orin NX only). Attempts: one timing run and one study run counted in the notes.
 Offline only: no arm, and open-loop seam error is not a success proxy.
+
+
+Split: none; uses the policy-rollout dataset, not the demonstrations ([SPLITS.md](../../SPLITS.md))

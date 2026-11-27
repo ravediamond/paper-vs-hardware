@@ -5,7 +5,9 @@ re-tested on a ≈ €1,350 rig (an SO-101 arm, two webcams and a Jetson Orin NX
 code: **[the register](https://shissorobotics.com/papers/)**. Every post there has a folder here with the code, pinned
 data and checkpoints to reproduce it.
 
-**Reproducibility, checked cold on 2026-10-31:** L0 29 / 29 PASS; L1 6 reproduced, 0 contradicted — the table, the
+Which episodes are held out, per folder and per baseline: **[`SPLITS.md`](SPLITS.md)**; per-episode task, layout and split membership: [`data/so101_bowls_all_trimmed/episodes.csv`](data/so101_bowls_all_trimmed/episodes.csv).
+
+**Reproducibility, checked cold on 2026-10-31:** L0 29 / 29 PASS on the 29 folders that existed then (the 5 other folders up to 2026-11-01 and the 16 later ones were not in that check); L1 6 reproduced, 0 contradicted — the table, the
 versions used and the tolerance rule are in [`rig/REPRODUCIBILITY.md`](rig/REPRODUCIBILITY.md).
 
 | folder | posts | compute | cost (USD, retries incl.) | L0 | L1 |
@@ -44,19 +46,35 @@ versions used and the tolerance rule are in [`rig/REPRODUCIBILITY.md`](rig/REPRO
 | [2026-11-01-race-diagnostic](posts/2026-11-01-race-diagnostic/) | gate log: RACE diagnostic | Orin NX (CPU) | 0 | ✔ | SmolVLA chunks, CPU |
 | [2026-11-01-vla-corrector-zju](posts/2026-11-01-vla-corrector-zju/) | gate log: VLA-Corrector (ZJU) monitor | Orin NX | 0 | ✔ | Orin GPU, ~3 h |
 | [2026-11-01-execution-gap](posts/2026-11-01-execution-gap/) | gate log: execution gap (C1, C2) | Orin NX (CPU) | 0 | ✔ | rollouts public, CPU |
+| [2026-11-10-g05-claims-vs-so101](posts/2026-11-10-g05-claims-vs-so101/) | 11-10 G05 claims vs SO-101 | Orin NX | not stated in the folder | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-11-paper-vs-hardware-gawm](posts/2026-11-11-paper-vs-hardware-gawm/) | PvH GAWM | vast.ai GPU, 24 GB (protocol cap $6) | not stated in the folder | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-11-paper-vs-hardware-la-jepa](posts/2026-11-11-paper-vs-hardware-la-jepa/) | PvH La-JEPA | vast.ai GPU (protocol cap $15) | not stated in the folder | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-12-paper-vs-hardware-optta](posts/2026-11-12-paper-vs-hardware-optta/) | PvH OpTTA | Orin NX | 0 (protocol) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-12-paper-vs-hardware-platonic-cameras](posts/2026-11-12-paper-vs-hardware-platonic-cameras/) | PvH Platonic cameras | Orin NX | not stated in the folder | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-12-paper-vs-hardware-v-jepa-2-distillation](posts/2026-11-12-paper-vs-hardware-v-jepa-2-distillation/) | PvH V-JEPA 2 distillation | two rented GPUs (protocol cap $6) | not stated in the folder | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-adaptive-chunking-entropy](posts/2026-11-15-paper-vs-hardware-adaptive-chunking-entropy/) | PvH adaptive chunking, entropy | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-curewm](posts/2026-11-15-paper-vs-hardware-curewm/) | PvH CureWM | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-failbench](posts/2026-11-15-paper-vs-hardware-failbench/) | PvH FailBench | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-foresight-lite](posts/2026-11-15-paper-vs-hardware-foresight-lite/) | PvH Foresight-lite | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-freebar](posts/2026-11-15-paper-vs-hardware-freebar/) | PvH FreeBar | Orin NX | 0 | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-jetson-pi](posts/2026-11-15-paper-vs-hardware-jetson-pi/) | PvH Jetson-Pi | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-replanmem](posts/2026-11-15-paper-vs-hardware-replanmem/) | PvH ReplanMem | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-topreward-v2](posts/2026-11-15-paper-vs-hardware-topreward-v2/) | PvH TOPReward v2 | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-val-loss](posts/2026-11-15-paper-vs-hardware-val-loss/) | PvH validation loss | vast.ai GPU | 4.135 | pending (WS-321) | L0 pending (WS-321) |
+| [2026-11-15-paper-vs-hardware-vla-fail](posts/2026-11-15-paper-vs-hardware-vla-fail/) | PvH VLA-Fail | Orin NX | 0 (GPU cost in the work repo log) | pending (WS-321) | L0 pending (WS-321) |
 
-**All 43 posts:** ~$46.3–47.3 on vast.ai and ~$4.9–5.9 of API (Gemini; Flora on vast is in the GPU figure), failed or never-finished attempts included where the research notes record them: G0 ($2.96), HWM's red-only first run (~$0.2), TurboVLA path A (~$0.8), Robometer G9b (~$2.3–3.3, never trained), Robometer OOM re-score (~$1). Not recorded, so not in the total: the training of the ACT, SmolVLA and port-era TurboVLA checkpoints. One post has no run behind it ([the station as a harness](https://shissorobotics.com/blog/2026/10/22/the-station-as-a-harness/)). Arithmetic: `costs.md` in the research repo (not public); every figure is in the folder's README.
+**All 50 folders** (the 34 folders of the 2026-10-31 count cover 43 posts; the 16 folders added since have no post count here): ~$46.3–47.3 on vast.ai and ~$4.9–5.9 of API (Gemini; Flora on vast is in the GPU figure), failed or never-finished attempts included where the research notes record them: G0 ($2.96), HWM's red-only first run (~$0.2), TurboVLA path A (~$0.8), Robometer G9b (~$2.3–3.3, never trained), Robometer OOM re-score (~$1). The 16 later folders add $4.135 (validation loss); GAWM, La-JEPA, V-JEPA 2 distillation, Platonic cameras and G05 state no cost in their folder, so none is in the total. Not recorded, so not in the total: the training of the ACT, SmolVLA and port-era TurboVLA checkpoints. One post has no run behind it ([the station as a harness](https://shissorobotics.com/blog/2026/10/22/the-station-as-a-harness/)). Arithmetic: `costs.md` in the research repo (not public); every figure is in the folder's README.
 
 ## Replication levels
 
-- **L0, check the numbers:** recompute the post's numbers from the small files in `expected/` (seconds, CPU,
-  standard library or numpy). Every folder has `l0_check.py`. Where `expected/` holds rows (per-seed, per-frame,
+- L0 (check the numbers): recompute the post's numbers from the small files in `expected/` (seconds, CPU,
+  standard library or numpy). The 34 folders up to 2026-11-01 have `l0_check.py`; the 16 folders from 2026-11-10 on have none yet (WS-321). Where `expected/` holds rows (per-seed, per-frame,
   per-layout, per-tick), the number is recomputed from them; where it only holds a summary (the Robometer pooled AUROC,
   the LeWorldModel open-loop errors), L0 reads the pinned result file and each line says so. Per-rollout scores for a
   true AUROC recomputation are L1.
-- **L1, rerun the analysis:** from the public dataset and checkpoint at the pinned revision, rerun the script that
+- L1 (rerun the analysis): from the public dataset and checkpoint at the pinned revision, rerun the script that
   produced the numbers (CPU or one consumer GPU; time given per folder).
-- **L2, rerun on hardware:** the robot-side protocol, for someone with an SO-101. Described, not re-verified here.
+- L2 (rerun on hardware): the robot-side protocol, for someone with an SO-101. Described, not re-verified here.
 
 Each folder: `README.md` (claim, post link, what is not proven), `REPRODUCE.md` (per level, expected output,
 tolerance), `scripts/` (only what the post needs, copied from the research repo), `expected/`, `env/` (pins).

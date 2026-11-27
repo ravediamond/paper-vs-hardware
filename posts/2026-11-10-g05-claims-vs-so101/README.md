@@ -4,6 +4,8 @@ Post: https://shissorobotics.com/blog/2026/11/10/g05-claims-vs-so101/
 
 Release claim: not tested. On this rig: unclear.
 
+Split: not stated in this folder ([SPLITS.md](../../SPLITS.md))
+
 What is here:
 - `scripts/s2_latency.py`: 5 warm-up and 50 timed `predict_action_chunk` calls per system (System 2, then System 1) on frames cycled from two earlier SO-101 rollouts; writes the median, p90, min, max and peak torch memory.
 - `scripts/s2_swap_probe.py`: its `frames` subcommand builds the frames file (`outputs/s2/frames.npz`).

@@ -4,6 +4,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-reap/
 - https://shissorobotics.com/blog/2026/10/26/audit-your-labels-where-they-matter/
 
+Split: G15 dev / test of the 69 rollouts ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com result 2.
 
 ## Claim

@@ -5,6 +5,8 @@ Posts:
 - https://shissorobotics.com/blog/2026/10/13/the-world-model-loses-to-the-commanded-joints/
 - https://shissorobotics.com/blog/2026/10/23/paper-vs-hardware-leworldmodel/
 
+Split: layout split, 157 train / 25 val ([SPLITS.md](../../SPLITS.md))
+
 On the site: shissorobotics.com results 4 and 5.
 
 ## Claim
