@@ -1,6 +1,6 @@
 """WS-253 analysis: rows.jsonl + timing.json -> results/summary.json and results/tables.md.
 Statistics as PROTOCOL.md section 3: episode-level bootstrap (resample episodes, pool their boundaries), 2000 resamples, seed 0.
-Usage: python3 projects/freebar/analyze.py outputs/ws253_study outputs/ws253_timing/timing.json projects/freebar/results
+Usage: python3 scripts/analyze.py data/study TIMING.json OUT_DIR
 """
 import json
 import sys
@@ -9,14 +9,14 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "projects/offline-sprint/kit"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from metrics import B, SEED  # noqa: E402
 
 study, timing_f, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 out.mkdir(parents=True, exist_ok=True)
 rows = [json.loads(l) for l in (study / "rows.jsonl").read_text().splitlines() if l]
 meta = json.load(open(study / "meta.json"))
-g13b = json.load(open(ROOT / "shared/gate/data/2026-10-19_g13b_offline/g13b_summary.json"))
+g13b = json.load(open(ROOT / "2026-10-30-paper-vs-hardware-pact/shared/gate/data/2026-10-19_g13b_offline/g13b_summary.json"))
 g13b_eps = g13b["meta"]["episodes"]
 timing = json.load(open(timing_f))["ms"]
 eps = sorted({r["episode"] for r in rows})
