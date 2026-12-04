@@ -7,7 +7,7 @@ Split: not stated in this folder ([SPLITS.md](../../SPLITS.md)); the released ch
 ```bash
 python3 -I l0_check.py
 ```
-Needs numpy. It reruns `scripts/analyze.py` on the five hold-out error files (`data/err_act.csv`, `err_smolvla.csv`, `err_dp_trim.csv`, `err_dp_untrim.csv`, `err_pi05.csv`: one row per checkpoint, 62 checkpoints in all)
+Needs numpy. It reruns `scripts/analyze.py` on the five hold-out error files (`data/err_act.csv`, `err_smolvla.csv`, `err_dp_trim.csv`, `err_dp_untrim.csv`, `err_pi05.csv`: one row per checkpoint, 76 checkpoints in all)
 and the per-budget success rates of the paper (`data/paper_success.csv`): the Spearman rho of hold-out error against success per line, its bootstrap interval over checkpoints (2,000 resamples, seed 0), the gap
 to the paper's rho and the training-budget baseline. The table must equal `expected/rho_all.md` character for character, and `expected/summary.json` must agree with it. Expected: every line `ok`, last line `L0 PASS`.
 
