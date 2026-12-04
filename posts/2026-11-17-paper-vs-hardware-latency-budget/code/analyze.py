@@ -3,7 +3,10 @@ import json, math, itertools, collections
 import numpy as np
 from scipy.stats import binomtest
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-R = 'paper-vs-hardware/latency-budget/results/'
+import sys
+from pathlib import Path
+R = str(Path(__file__).resolve().parent.parent / 'expected') + '/'
+OUT = sys.argv[1] + '/'
 rows = [json.loads(l) for l in open(R + 'rows.jsonl')]
 S = collections.defaultdict(dict); T = collections.defaultdict(dict); C = collections.defaultdict(dict)
 for r in rows:
@@ -46,12 +49,12 @@ steps = {'R10': 10, 'R25': 25, 'R100': 100}
 ex = [r for r in rows if r['row'] == 'R100D']
 if ex:
     k = sum(int(r['success']) for r in ex); V['exploratory_R100D_frozen'] = dict(n=len(ex), k=k, pct=100*k/len(ex))
-json.dump(V, open(R + 'verdict.json', 'w'), indent=1, default=float)
+json.dump(V, open(OUT + 'verdict.json', 'w'), indent=1, default=float)
 fig, ax = plt.subplots(figsize=(5, 3.5))
 for cond, col in (('frozen', '#1f77b4'), ('real', '#d95f02')):
     y = [V['rows'][f'{r}_{cond}']['pct'] for r in core]; w = [V['rows'][f'{r}_{cond}']['wilson'] for r in core]
     ax.errorbar([steps[r] for r in core], y, yerr=[[a-l for a, (l, h) in zip(y, w)], [h-a for a, (l, h) in zip(y, w)]], marker='o', color=col, label={'frozen': 'Frozen world', 'real': 'Real-time world'}[cond], capsize=3)
-ax.set_xscale('log'); ax.set_xticks([10, 25, 100]); ax.set_xticklabels(['10', '25', '100']); ax.set_xlabel('Denoising steps'); ax.set_ylabel('Success (%)'); ax.set_ylim(0, 100); ax.legend(); fig.tight_layout(); fig.savefig(R + 'plot_success_vs_steps.png', dpi=150)
+ax.set_xscale('log'); ax.set_xticks([10, 25, 100]); ax.set_xticklabels(['10', '25', '100']); ax.set_xlabel('Denoising steps'); ax.set_ylabel('Success (%)'); ax.set_ylim(0, 100); ax.legend(); fig.tight_layout(); fig.savefig(OUT + 'plot_success_vs_steps.png', dpi=150)
 fig, ax = plt.subplots(figsize=(5, 3.5))
 xs = np.arange(3); ax.bar(xs, [-L2[r]['point_pts'] for r in core], yerr=[[-L2[r]['point_pts'] - (-L2[r]['ci_pts'][1]) for r in core], [(-L2[r]['ci_pts'][0]) - (-L2[r]['point_pts']) for r in core]], color='#d95f02', capsize=3)
-ax.set_xticks(xs); ax.set_xticklabels(core); ax.set_ylabel('Drop, Real time vs Frozen (points)'); fig.tight_layout(); fig.savefig(R + 'plot_paired_drop.png', dpi=150)
+ax.set_xticks(xs); ax.set_xticklabels(core); ax.set_ylabel('Drop, Real time vs Frozen (points)'); fig.tight_layout(); fig.savefig(OUT + 'plot_paired_drop.png', dpi=150)
