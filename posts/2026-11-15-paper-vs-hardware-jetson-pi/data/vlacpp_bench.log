@@ -1,0 +1,10 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15655 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15655 MiB
+ggml_backend_cuda_graph_compute: CUDA graph warmup complete
+ggml_backend_cuda_graph_compute: CUDA graph warmup complete
+vla: arch = pi05
+vla(pi05): hidden=2048 inter=16384 heads=8q/1kv x256 n_layers=18 expert_h=1024 expert_inter=4096 chunk=50 steps=10 real_state=8 real_action=7 max_len=200 matmul_weights=BF16
+vla(pi05): backend = CUDA (device 0)
+vla(pi05): resident weights = 5.05 GiB
+vla(pi05): model loaded (n_threads=8)
+pi05-libero.gguf: min 742.6 ms  mean 743.4 ms  p50 743.0 ms  p90 744.2 ms  vision 152.7 ms  (2 views, 224x224, 16 tokens, 50 reps)

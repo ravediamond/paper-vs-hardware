@@ -1,0 +1,5 @@
+): resident weights = 5.05 GiB
+vla(pi05): model loaded (n_threads=8)
+pi05-libero.gguf: min 742.6 ms  mean 745.9 ms  p50 744.2 ms  p90 754.1 ms  vision 153.1 ms  (2 views, 224x224, 16 tokens, 50 reps)
+
+VmHWM_MB 499
