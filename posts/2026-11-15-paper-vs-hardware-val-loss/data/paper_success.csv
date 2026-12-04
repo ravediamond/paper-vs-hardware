@@ -1,0 +1,26 @@
+line,budget,successes,episodes,source
+ACT,12,1,40,2610.37170 Table 6 p.11 (pooled over seeds)
+ACT,25,11,40,2610.37170 Table 6 p.11
+ACT,50,18,40,2610.37170 Table 6 p.11
+ACT,100,37,40,2610.37170 Table 6 p.11
+ACT,200,35,40,2610.37170 Table 6 p.11
+pi05_expert,12,16,40,2610.37170 Table 6 p.11
+pi05_expert,25,28,40,2610.37170 Table 6 p.11
+pi05_expert,50,27,40,2610.37170 Table 6 p.11
+pi05_expert,100,30,40,2610.37170 Table 6 p.11
+pi05_expert,200,29,40,2610.37170 Table 6 p.11
+SmolVLA,12,2,40,2610.37170 Table 6 p.11
+SmolVLA,25,4,40,2610.37170 Table 6 p.11
+SmolVLA,50,21,40,2610.37170 Table 6 p.11
+SmolVLA,100,14,40,2610.37170 Table 6 p.11
+SmolVLA,200,15,40,2610.37170 Table 6 p.11
+DP_trimmed,12,0,20,2610.37170 Table 6 p.11
+DP_trimmed,25,6,20,2610.37170 Table 6 p.11
+DP_trimmed,50,25,50,2610.37170 Table 6 p.11
+DP_trimmed,100,6,30,2610.37170 Table 6 p.11
+DP_trimmed,200,12,30,2610.37170 Table 6 p.11
+DP_untrimmed,12,0,20,2610.37170 Table 6 p.11
+DP_untrimmed,25,1,20,2610.37170 Table 6 p.11
+DP_untrimmed,50,0,20,2610.37170 Table 6 p.11
+DP_untrimmed,100,0,30,2610.37170 Table 6 p.11
+DP_untrimmed,200,2,20,2610.37170 Table 6 p.11
