@@ -1,0 +1,11 @@
+{
+ "rule": "stall speed = 1.5 x p99 of the smoothed max-joint speed over each success's final still run (trailing frames <= one encoder count per frame, 2.637 deg/s), before end or reset; smoothing 0.5 s trailing median (owner 2026-10-26, option b)",
+ "successes_with_a_still_run": 37,
+ "source": "ravediamond/so101-bowls-policy-rollouts",
+ "labels": "/work/data/rollouts/so101-bowls-policy-rollouts_labels.csv",
+ "successes": 44,
+ "rest_frames": 3395,
+ "p50_deg_s": 0.0,
+ "p99_deg_s": 0.0,
+ "stall_deg_s": 0.0
+}
