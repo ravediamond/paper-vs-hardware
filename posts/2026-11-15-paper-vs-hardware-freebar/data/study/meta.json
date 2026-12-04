@@ -1,0 +1,41 @@
+{
+  "policy_path": "ravediamond/smolvla_2026-09-24_14-34-40",
+  "revision": "c1d76f6",
+  "repo_id": "ravediamond/so101_bowls_all",
+  "episodes": [
+    2,
+    6,
+    12,
+    29,
+    44,
+    51,
+    84,
+    88,
+    97,
+    101,
+    104,
+    106,
+    112,
+    113,
+    129,
+    138,
+    139,
+    158,
+    170,
+    171
+  ],
+  "s": 25,
+  "delays": [
+    8,
+    12,
+    20
+  ],
+  "beta_rtc": 5.0,
+  "seed": 0,
+  "device": "cuda",
+  "freebar": {
+    "alpha": 10.0,
+    "lam_max": 5.0,
+    "decay": 3.0
+  }
+}

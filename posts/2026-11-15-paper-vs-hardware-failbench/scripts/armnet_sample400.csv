@@ -1,0 +1,401 @@
+episode_index,success_class,policy_type,length,task,videos/observation.images.top/chunk_index,videos/observation.images.top/file_index,videos/observation.images.top/from_timestamp,videos/observation.images.top/to_timestamp,videos/observation.images.wrist/chunk_index,videos/observation.images.wrist/file_index,videos/observation.images.wrist/from_timestamp,videos/observation.images.wrist/to_timestamp
+8,failure,diffusion,504,Insert the colourful ring into the central wooden peg,0,0,167.9,193.1,0,0,167.9,193.1
+9,failure,diffusion,508,Insert the colourful ring into the central wooden peg,0,0,193.1,218.5,0,0,193.1,218.5
+15,failure,diffusion,470,Insert the colourful ring into the central wooden peg,0,1,0.0,23.5,0,1,0.0,23.5
+20,failure,diffusion,495,Insert the colourful ring into the central wooden peg,0,1,122.1,146.85,0,1,122.1,146.85
+25,failure,diffusion,475,Insert the colourful ring into the central wooden peg,0,1,238.85000000000002,262.6,0,1,238.85000000000002,262.6
+29,failure,diffusion,491,Insert the colourful ring into the central wooden peg,0,1,333.00000000000006,357.55000000000007,0,1,333.00000000000006,357.55000000000007
+31,successful,act,226,Insert the colourful ring into the central wooden peg,0,2,14.7,26.0,0,2,14.7,26.0
+41,successful,act,218,Insert the colourful ring into the central wooden peg,0,2,193.65000000000003,204.55000000000004,0,2,193.65000000000003,204.55000000000004
+46,successful,act,213,Insert the colourful ring into the central wooden peg,0,3,20.2,30.85,0,3,20.2,30.85
+47,successful,act,200,Insert the colourful ring into the central wooden peg,0,3,30.85,40.85,0,3,30.85,40.85
+52,failure,act,464,Insert the colourful ring into the central wooden peg,0,3,127.4,150.6,0,3,127.4,150.6
+55,failure,act,466,Insert the colourful ring into the central wooden peg,0,3,196.95,220.25,0,3,196.95,220.25
+62,successful,smolvla,236,Insert the colourful ring into the central wooden peg,0,4,55.0,66.8,0,4,55.0,66.8
+67,successful,smolvla,210,Insert the colourful ring into the central wooden peg,0,4,169.39999999999998,179.89999999999998,0,4,169.39999999999998,179.89999999999998
+76,successful,smolvla,250,Insert the colourful ring into the central wooden peg,0,4,387.45,399.95,0,4,387.45,399.95
+81,failure,smolvla,559,Insert the colourful ring into the central wooden peg,0,4,499.7,527.65,0,4,499.7,527.65
+82,failure,smolvla,549,Insert the colourful ring into the central wooden peg,0,4,527.65,555.1,0,4,527.65,555.1
+83,failure,smolvla,555,Insert the colourful ring into the central wooden peg,0,4,555.1,582.85,0,4,555.1,582.85
+85,successful,smolvla,400,Insert the colourful ring into the central wooden peg,0,4,592.45,612.45,0,4,592.45,612.45
+87,successful,smolvla,200,Insert the colourful ring into the central wooden peg,0,4,635.1500000000001,645.1500000000001,0,4,635.1500000000001,645.1500000000001
+88,successful,smolvla,220,Insert the colourful ring into the central wooden peg,0,5,0.0,11.0,0,4,650.8500000000001,661.8500000000001
+103,successful,smolvla,216,Insert the colourful ring into the central wooden peg,0,6,323.09999999999997,333.9,0,5,323.09999999999997,333.9
+104,successful,smolvla,200,Insert the colourful ring into the central wooden peg,0,6,351.7,361.7,0,5,351.7,361.7
+105,failure,molmoact2,423,Insert the colourful ring into the central wooden peg,0,7,0.0,21.15,0,6,0.0,21.15
+122,failure,molmoact2,439,Insert the colourful ring into the central wooden peg,0,7,378.75,400.7,0,6,378.75,400.7
+125,successful,molmoact2,198,Insert the colourful ring into the central wooden peg,0,7,445.25,455.15,0,6,445.25,455.15
+130,failure,molmoact2,456,Insert the colourful ring into the central wooden peg,0,7,544.05,566.8499999999999,0,6,544.05,566.8499999999999
+157,failure,molmoact2,451,Insert the colourful ring into the central wooden peg,0,9,471.65000000000003,494.20000000000005,0,8,471.65000000000003,494.20000000000005
+160,successful,molmoact2,239,Insert the colourful ring into the central wooden peg,0,9,537.6500000000001,549.6000000000001,0,8,537.6500000000001,549.6000000000001
+165,successful,grootn1.7,192,Insert the colourful ring into the central wooden peg,0,11,0.0,9.6,0,9,0.0,9.6
+168,successful,grootn1.7,236,Insert the colourful ring into the central wooden peg,0,11,40.2,52.0,0,9,40.2,52.0
+174,failure,grootn1.7,452,Insert the colourful ring into the central wooden peg,0,11,149.1,171.7,0,9,149.1,171.7
+177,successful,grootn1.7,202,Insert the colourful ring into the central wooden peg,0,11,204.59999999999997,214.69999999999996,0,9,204.59999999999997,214.69999999999996
+178,successful,grootn1.7,260,Insert the colourful ring into the central wooden peg,0,11,214.69999999999996,227.69999999999996,0,9,214.69999999999996,227.69999999999996
+180,successful,grootn1.7,204,Insert the colourful ring into the central wooden peg,0,11,246.49999999999997,256.7,0,9,246.49999999999997,256.7
+186,successful,grootn1.7,250,Insert the colourful ring into the central wooden peg,0,11,349.09999999999985,361.59999999999985,0,9,349.09999999999985,361.59999999999985
+206,failure,pi0,557,Insert the colourful ring into the central wooden peg,0,12,282.29999999999995,310.15,0,10,282.29999999999995,310.15
+220,failure,pi0,574,Insert the colourful ring into the central wooden peg,0,13,275.05,303.75,0,11,275.05,303.75
+225,successful,pi0.5,426,Insert the colourful ring into the central wooden peg,0,14,0.0,21.3,0,12,0.0,21.3
+227,successful,pi0.5,380,Insert the colourful ring into the central wooden peg,0,14,49.7,68.7,0,12,49.7,68.7
+228,successful,pi0.5,200,Insert the colourful ring into the central wooden peg,0,14,73.30000000000001,83.30000000000001,0,12,73.30000000000001,83.30000000000001
+232,failure,pi0.5,545,Insert the colourful ring into the central wooden peg,0,14,154.35000000000002,181.60000000000002,0,12,154.35000000000002,181.60000000000002
+234,failure,pi0.5,541,Insert the colourful ring into the central wooden peg,0,14,210.20000000000002,237.25000000000003,0,12,210.20000000000002,237.25000000000003
+240,successful,pi0.5,184,Insert the colourful ring into the central wooden peg,0,15,0.0,9.2,0,13,0.0,9.2
+242,successful,pi0.5,196,Insert the colourful ring into the central wooden peg,0,15,28.7,38.5,0,13,28.7,38.5
+244,successful,pi0.5,530,Insert the colourful ring into the central wooden peg,0,15,69.9,96.4,0,13,69.9,96.4
+250,successful,pi0.5,429,Insert the colourful ring into the central wooden peg,0,15,238.85,260.3,0,13,238.85,260.3
+307,failure,diffusion,458,Stack the colouful blocks on top of each other,0,18,45.9,68.8,0,16,45.9,68.8
+314,failure,diffusion,452,Stack the colouful blocks on top of each other,0,18,204.15,226.75,0,16,204.15,226.75
+319,failure,diffusion,460,Stack the colouful blocks on top of each other,0,18,316.95000000000005,339.95000000000005,0,16,316.95000000000005,339.95000000000005
+323,failure,diffusion,427,Stack the colouful blocks on top of each other,0,19,67.80000000000001,89.15,0,17,67.80000000000001,89.15
+324,failure,diffusion,457,Stack the colouful blocks on top of each other,0,19,89.15,112.0,0,17,89.15,112.0
+334,failure,diffusion,449,Stack the colouful blocks on top of each other,0,19,315.15,337.59999999999997,0,17,315.15,337.59999999999997
+336,failure,act,450,Stack the colouful blocks on top of each other,0,20,22.8,45.3,0,18,22.8,45.3
+351,failure,act,481,Stack the colouful blocks on top of each other,0,21,23.45,47.5,0,19,23.45,47.5
+355,failure,act,478,Stack the colouful blocks on top of each other,0,21,117.19999999999999,141.1,0,19,117.19999999999999,141.1
+359,failure,act,474,Stack the colouful blocks on top of each other,0,21,207.79999999999998,231.49999999999997,0,19,207.79999999999998,231.49999999999997
+365,failure,smolvla,449,Stack the colouful blocks on top of each other,0,22,0.0,22.45,0,20,0.0,22.45
+386,failure,smolvla,426,Stack the colouful blocks on top of each other,0,23,135.65,156.95000000000002,0,21,135.65,156.95000000000002
+402,failure,smolvla,289,Stack the colouful blocks on top of each other,0,24,156.35,170.79999999999998,0,22,156.35,170.79999999999998
+405,failure,smolvla,475,Stack the colouful blocks on top of each other,0,24,215.89999999999998,239.64999999999998,0,22,215.89999999999998,239.64999999999998
+409,successful,smolvla,220,Stack the colouful blocks on top of each other,0,24,307.4,318.4,0,22,307.4,318.4
+415,failure,molmoact2,342,Stack the colouful blocks on top of each other,0,25,87.19999999999999,104.29999999999998,0,23,87.19999999999999,104.29999999999998
+431,failure,molmoact2,367,Stack the colouful blocks on top of each other,0,25,359.6499999999999,377.99999999999994,0,23,359.6499999999999,377.99999999999994
+434,failure,molmoact2,374,Stack the colouful blocks on top of each other,0,25,415.29999999999995,433.99999999999994,0,24,18.8,37.5
+435,failure,molmoact2,375,Stack the colouful blocks on top of each other,0,25,433.99999999999994,452.74999999999994,0,24,37.5,56.25
+438,failure,molmoact2,340,Stack the colouful blocks on top of each other,0,25,489.3499999999999,506.3499999999999,0,24,92.85000000000001,109.85000000000001
+439,failure,molmoact2,311,Stack the colouful blocks on top of each other,0,25,506.3499999999999,521.8999999999999,0,24,109.85000000000001,125.4
+444,failure,molmoact2,416,Stack the colouful blocks on top of each other,0,26,83.2,104.0,0,25,83.2,104.0
+451,failure,molmoact2,476,Stack the colouful blocks on top of each other,0,26,251.4,275.2,0,25,251.4,275.2
+453,successful,molmoact2,269,Stack the colouful blocks on top of each other,0,26,297.09999999999997,310.54999999999995,0,25,297.09999999999997,310.54999999999995
+479,successful,grootn1.7,240,Stack the colouful blocks on top of each other,0,28,202.05,214.05,0,27,202.05,214.05
+483,failure,grootn1.7,436,Stack the colouful blocks on top of each other,0,28,285.95,307.75,0,27,285.95,307.75
+490,failure,grootn1.7,417,Stack the colouful blocks on top of each other,0,28,426.74999999999994,447.59999999999997,0,27,426.74999999999994,447.59999999999997
+497,failure,grootn1.7,449,Stack the colouful blocks on top of each other,0,28,571.0500000000001,593.5000000000001,0,28,0.0,22.45
+500,failure,pi0,570,Stack the colouful blocks on top of each other,0,30,0.0,28.5,0,29,0.0,28.5
+508,successful,pi0,180,Stack the colouful blocks on top of each other,0,30,220.95000000000002,229.95000000000002,0,29,220.95000000000002,229.95000000000002
+509,failure,pi0,562,Stack the colouful blocks on top of each other,0,30,243.20000000000002,271.3,0,29,243.20000000000002,271.3
+511,successful,pi0,200,Stack the colouful blocks on top of each other,0,30,298.6,308.6,0,29,298.6,308.6
+514,successful,pi0,324,Stack the colouful blocks on top of each other,0,30,369.09999999999997,385.29999999999995,0,29,369.09999999999997,385.29999999999995
+527,successful,pi0,230,Stack the colouful blocks on top of each other,0,31,84.85,96.35,0,30,275.70000000000005,287.20000000000005
+529,successful,pi0,230,Stack the colouful blocks on top of each other,0,31,125.15,136.65,0,30,316.00000000000006,327.50000000000006
+535,failure,pi0.5,556,Stack the colouful blocks on top of each other,0,32,109.7,137.5,0,31,109.7,137.5
+537,successful,pi0.5,209,Stack the colouful blocks on top of each other,0,32,165.75,176.2,0,31,165.75,176.2
+542,successful,pi0.5,400,Stack the colouful blocks on top of each other,0,32,261.75,281.75,0,31,261.75,281.75
+544,failure,pi0.5,570,Stack the colouful blocks on top of each other,0,32,318.35,346.85,0,31,318.35,346.85
+545,successful,pi0.5,190,Stack the colouful blocks on top of each other,0,32,346.85,356.35,0,31,346.85,356.35
+549,successful,pi0.5,250,Stack the colouful blocks on top of each other,0,32,422.1000000000001,434.6000000000001,0,31,422.1000000000001,434.6000000000001
+620,failure,diffusion,394,Insert the missing tool into the empty slot on the toolbox,0,36,201.45000000000002,221.15,0,35,201.45000000000002,221.15
+629,successful,diffusion,304,Insert the missing tool into the empty slot on the toolbox,0,36,374.05,389.25,0,36,20.25,35.45
+644,failure,act,469,Insert the missing tool into the empty slot on the toolbox,0,38,93.05,116.5,0,37,93.05,116.5
+646,failure,act,464,Insert the missing tool into the empty slot on the toolbox,0,38,139.25,162.45,0,37,139.25,162.45
+656,failure,act,468,Insert the missing tool into the empty slot on the toolbox,0,38,370.6499999999999,394.0499999999999,0,37,370.6499999999999,394.0499999999999
+663,failure,act,469,Insert the missing tool into the empty slot on the toolbox,0,39,89.45,112.9,0,38,112.35000000000001,135.8
+669,failure,act,479,Insert the missing tool into the empty slot on the toolbox,0,39,226.1,250.04999999999998,0,38,249.0,272.95
+672,failure,act,659,Insert the missing tool into the empty slot on the toolbox,0,40,66.19999999999999,99.14999999999999,0,39,66.19999999999999,99.14999999999999
+677,failure,act,642,Insert the missing tool into the empty slot on the toolbox,0,40,181.8,213.9,0,39,181.8,213.9
+679,failure,act,291,Insert the missing tool into the empty slot on the toolbox,0,40,247.15,261.7,0,39,247.15,261.7
+684,successful,act,557,Insert the missing tool into the empty slot on the toolbox,0,40,390.15,418.0,0,39,390.15,418.0
+685,failure,act,660,Insert the missing tool into the empty slot on the toolbox,0,40,418.0,451.0,0,40,0.0,33.0
+693,failure,act,629,Insert the missing tool into the empty slot on the toolbox,0,41,229.54999999999998,261.0,0,40,262.54999999999995,293.99999999999994
+699,successful,act,536,Insert the missing tool into the empty slot on the toolbox,0,41,392.24999999999994,419.04999999999995,0,41,32.45,59.25
+702,failure,smolvla,468,Insert the missing tool into the empty slot on the toolbox,0,42,44.85,68.25,0,42,44.85,68.25
+705,failure,smolvla,444,Insert the missing tool into the empty slot on the toolbox,0,42,112.89999999999999,135.1,0,42,112.89999999999999,135.1
+706,failure,smolvla,455,Insert the missing tool into the empty slot on the toolbox,0,42,135.1,157.85,0,42,135.1,157.85
+716,failure,smolvla,456,Insert the missing tool into the empty slot on the toolbox,0,42,360.99999999999994,383.79999999999995,0,42,360.99999999999994,383.79999999999995
+727,failure,smolvla,443,Insert the missing tool into the empty slot on the toolbox,0,43,178.45000000000002,200.60000000000002,0,43,223.35,245.5
+729,failure,smolvla,456,Insert the missing tool into the empty slot on the toolbox,0,43,222.70000000000002,245.50000000000003,0,43,267.6,290.40000000000003
+746,failure,smolvla,619,Insert the missing tool into the empty slot on the toolbox,0,46,31.95,62.9,0,46,31.95,62.9
+748,failure,smolvla,640,Insert the missing tool into the empty slot on the toolbox,0,46,95.19999999999999,127.19999999999999,0,46,95.19999999999999,127.19999999999999
+751,failure,smolvla,633,Insert the missing tool into the empty slot on the toolbox,0,46,191.14999999999998,222.79999999999998,0,46,191.14999999999998,222.79999999999998
+758,failure,smolvla,625,Insert the missing tool into the empty slot on the toolbox,0,46,402.3999999999999,433.6499999999999,0,47,53.9,85.15
+763,failure,molmoact2,492,Insert the missing tool into the empty slot on the toolbox,0,48,65.19999999999999,89.79999999999998,0,48,65.19999999999999,89.79999999999998
+769,failure,molmoact2,456,Insert the missing tool into the empty slot on the toolbox,0,48,215.7,238.5,0,48,215.7,238.5
+773,failure,molmoact2,495,Insert the missing tool into the empty slot on the toolbox,0,48,308.99999999999994,333.74999999999994,0,48,308.99999999999994,333.74999999999994
+774,successful,molmoact2,329,Insert the missing tool into the empty slot on the toolbox,0,48,333.74999999999994,350.19999999999993,0,48,333.74999999999994,350.19999999999993
+778,successful,molmoact2,324,Insert the missing tool into the empty slot on the toolbox,0,48,411.8999999999999,428.0999999999999,0,49,61.699999999999996,77.89999999999999
+784,successful,molmoact2,351,Insert the missing tool into the empty slot on the toolbox,0,49,94.8,112.35,0,49,172.7,190.25
+789,failure,molmoact2,485,Insert the missing tool into the empty slot on the toolbox,0,49,205.45,229.7,0,49,283.34999999999997,307.59999999999997
+792,failure,molmoact2,587,Insert the missing tool into the empty slot on the toolbox,0,50,59.2,88.55000000000001,0,50,59.2,88.55000000000001
+798,failure,molmoact2,600,Insert the missing tool into the empty slot on the toolbox,0,50,216.25,246.25,0,50,216.25,246.25
+802,failure,molmoact2,647,Insert the missing tool into the empty slot on the toolbox,0,50,343.49999999999994,375.84999999999997,0,50,343.49999999999994,375.84999999999997
+805,failure,molmoact2,526,Insert the missing tool into the empty slot on the toolbox,0,51,26.9,53.2,0,51,58.65,84.95
+812,failure,molmoact2,579,Insert the missing tool into the empty slot on the toolbox,0,51,214.25000000000003,243.20000000000002,0,51,246.00000000000003,274.95000000000005
+849,failure,grootn1.7,347,Insert the missing tool into the empty slot on the toolbox,0,54,86.75,104.1,0,54,138.95000000000002,156.3
+850,failure,pi0,476,Insert the missing tool into the empty slot on the toolbox,0,55,0.0,23.8,0,55,0.0,23.8
+852,successful,pi0,260,Insert the missing tool into the empty slot on the toolbox,0,55,56.5,69.5,0,55,56.5,69.5
+859,successful,pi0,365,Insert the missing tool into the empty slot on the toolbox,0,55,228.2,246.45,0,55,228.2,246.45
+862,failure,pi0,351,Insert the missing tool into the empty slot on the toolbox,0,55,312.04999999999995,329.59999999999997,0,55,312.04999999999995,329.59999999999997
+863,successful,pi0,330,Insert the missing tool into the empty slot on the toolbox,0,55,329.59999999999997,346.09999999999997,0,56,0.0,16.5
+870,failure,pi0,635,Insert the missing tool into the empty slot on the toolbox,0,56,107.0,138.75,0,56,185.15,216.9
+874,failure,pi0,644,Insert the missing tool into the empty slot on the toolbox,0,56,203.90000000000003,236.10000000000002,0,56,282.05,314.25
+875,successful,pi0,368,Insert the missing tool into the empty slot on the toolbox,0,56,236.10000000000002,254.50000000000003,0,56,314.25,332.65
+877,successful,pi0,332,Insert the missing tool into the empty slot on the toolbox,0,56,276.55,293.15000000000003,0,57,22.05,38.650000000000006
+879,successful,pi0,650,Insert the missing tool into the empty slot on the toolbox,0,56,323.5,356.0,0,57,69.0,101.5
+880,successful,pi0.5,303,Insert the missing tool into the empty slot on the toolbox,0,57,0.0,15.15,0,58,0.0,15.15
+882,failure,pi0.5,642,Insert the missing tool into the empty slot on the toolbox,0,57,28.950000000000003,61.050000000000004,0,58,28.950000000000003,61.050000000000004
+883,successful,pi0.5,316,Insert the missing tool into the empty slot on the toolbox,0,57,61.050000000000004,76.85000000000001,0,58,61.050000000000004,76.85000000000001
+885,successful,pi0.5,310,Insert the missing tool into the empty slot on the toolbox,0,57,120.25,135.75,0,58,120.25,135.75
+887,successful,pi0.5,300,Insert the missing tool into the empty slot on the toolbox,0,57,169.0,184.0,0,58,169.0,184.0
+888,successful,pi0.5,333,Insert the missing tool into the empty slot on the toolbox,0,57,193.45,210.1,0,58,193.45,210.1
+890,successful,pi0.5,318,Insert the missing tool into the empty slot on the toolbox,0,57,242.75,258.65,0,58,242.75,258.65
+891,successful,pi0.5,350,Insert the missing tool into the empty slot on the toolbox,0,57,258.65,276.15,0,58,258.65,276.15
+901,failure,pi0.5,651,Insert the missing tool into the empty slot on the toolbox,0,58,57.25,89.8,0,59,117.0,149.55
+905,successful,pi0.5,300,Insert the missing tool into the empty slot on the toolbox,0,58,157.75,172.75,0,59,217.50000000000003,232.50000000000003
+963,successful,diffusion,340,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,63,82.65,99.65,0,64,82.65,99.65
+965,successful,diffusion,380,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,63,128.9,147.9,0,64,128.9,147.9
+966,successful,diffusion,460,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,63,149.25,172.25,0,64,149.25,172.25
+972,successful,diffusion,440,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,63,318.5,340.5,0,64,318.5,340.5
+977,successful,diffusion,480,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,64,0.0,24.0,0,65,95.69999999999999,119.69999999999999
+978,failure,diffusion,668,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,64,32.65,66.05,0,65,128.35,161.75
+979,successful,diffusion,257,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,64,66.05,78.89999999999999,0,65,161.75,174.6
+985,successful,diffusion,243,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,64,166.74999999999997,178.89999999999998,0,65,262.45,274.59999999999997
+988,successful,diffusion,385,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,64,219.54999999999998,238.79999999999998,0,65,315.25,334.5
+994,failure,act,289,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,65,109.15,123.60000000000001,0,66,109.15,123.60000000000001
+997,successful,act,359,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,65,183.15000000000003,201.10000000000002,0,66,183.15000000000003,201.10000000000002
+1001,failure,act,665,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,65,301.80000000000007,335.05000000000007,0,66,301.80000000000007,335.05000000000007
+1008,successful,act,240,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,66,109.9,121.9,0,67,176.55,188.55
+1018,successful,act,540,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,66,360.65000000000003,387.65000000000003,0,68,48.6,75.6
+1021,successful,smolvla,216,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,67,36.75,47.55,0,69,36.75,47.55
+1043,failure,smolvla,764,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,68,359.49999999999994,397.69999999999993,0,71,0.0,38.2
+1046,failure,smolvla,714,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,69,37.35,73.05000000000001,0,71,113.6,149.3
+1049,failure,smolvla,737,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,69,147.20000000000002,184.05,0,71,223.45000000000002,260.3
+1051,successful,molmoact2,400,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,70,24.85,44.85,0,72,24.85,44.85
+1062,successful,molmoact2,250,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,70,304.75,317.25,0,72,304.75,317.25
+1066,successful,molmoact2,260,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,70,398.09999999999997,411.09999999999997,0,73,25.95,38.95
+1080,failure,molmoact2,551,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,72,0.0,27.55,0,74,0.0,27.55
+1082,failure,molmoact2,580,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,72,56.650000000000006,85.65,0,74,56.650000000000006,85.65
+1090,failure,molmoact2,587,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,72,288.2,317.55,0,74,288.2,317.55
+1096,failure,molmoact2,586,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,73,57.0,86.3,0,75,145.7,175.0
+1107,failure,molmoact2,565,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,73,369.6,397.85,0,76,168.8,197.05
+1111,successful,grootn1.7,296,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,75,17.5,32.3,0,77,17.5,32.3
+1122,failure,grootn1.7,342,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,75,209.0,226.1,0,77,209.0,226.1
+1127,successful,grootn1.7,280,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,75,295.90000000000003,309.90000000000003,0,77,295.90000000000003,309.90000000000003
+1128,failure,grootn1.7,362,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,75,310.85,328.95000000000005,0,77,310.85,328.95000000000005
+1138,successful,grootn1.7,260,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,76,52.300000000000004,65.30000000000001,0,78,122.30000000000001,135.3
+1140,failure,pi0,664,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,77,0.0,33.2,0,79,0.0,33.2
+1141,successful,pi0,243,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,77,33.2,45.35,0,79,33.2,45.35
+1161,failure,pi0,649,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,79,192.64999999999998,225.09999999999997,0,81,192.64999999999998,225.09999999999997
+1162,failure,pi0,641,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,79,225.09999999999997,257.15,0,81,225.09999999999997,257.15
+1163,successful,pi0,234,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,79,257.15,268.84999999999997,0,81,257.15,268.84999999999997
+1167,failure,pi0,666,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,79,365.69999999999993,398.99999999999994,0,82,32.65,65.94999999999999
+1175,successful,pi0.5,666,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,81,159.79999999999998,193.09999999999997,0,83,159.79999999999998,193.09999999999997
+1184,successful,pi0.5,200,Remove the small middle tool (3/8 Extension Bar 75mm) from the toolbox,0,82,33.1,43.1,0,84,98.15,108.15
+1251,failure,diffusion,422,Put the eye drops on the shelf,0,88,20.85,41.95,0,90,20.85,41.95
+1255,successful,diffusion,321,Put the eye drops on the shelf,0,88,98.45000000000002,114.50000000000001,0,90,98.45000000000002,114.50000000000001
+1262,failure,diffusion,417,Put the eye drops on the shelf,0,88,234.10000000000002,254.95000000000002,0,90,234.10000000000002,254.95000000000002
+1263,failure,diffusion,401,Put the eye drops on the shelf,0,88,254.95000000000002,275.0,0,90,254.95000000000002,275.0
+1267,failure,diffusion,425,Put the eye drops on the shelf,0,88,333.95,355.2,0,90,333.95,355.2
+1271,successful,diffusion,321,Put the eye drops on the shelf,0,88,417.9,433.95,0,90,417.9,433.95
+1273,failure,diffusion,417,Put the eye drops on the shelf,0,88,455.0,475.85,0,90,455.0,475.85
+1290,failure,act,407,Put the eye drops on the shelf,0,89,246.9,267.25,0,91,246.9,267.25
+1297,failure,act,493,Put the eye drops on the shelf,0,89,407.8,432.45,0,91,407.8,432.45
+1303,failure,act,495,Put the eye drops on the shelf,0,89,542.3,567.05,0,92,47.25,72.0
+1321,failure,act,495,Put the eye drops on the shelf,0,91,271.75,296.5,0,93,271.75,296.5
+1327,failure,act,499,Put the eye drops on the shelf,0,91,419.8999999999999,444.8499999999999,0,94,24.7,49.65
+1346,successful,smolvla,178,Put the eye drops on the shelf,0,93,143.7,152.6,0,95,143.7,152.6
+1355,failure,smolvla,201,Put the eye drops on the shelf,0,93,344.2,354.25,0,95,344.2,354.25
+1358,failure,smolvla,483,Put the eye drops on the shelf,0,93,402.25,426.4,0,95,402.25,426.4
+1359,failure,smolvla,376,Put the eye drops on the shelf,0,93,426.4,445.2,0,95,426.4,445.2
+1360,failure,smolvla,480,Put the eye drops on the shelf,0,93,445.2,469.2,0,95,445.2,469.2
+1364,failure,smolvla,480,Put the eye drops on the shelf,0,93,541.3,565.3,0,95,541.3,565.3
+1373,failure,smolvla,243,Put the eye drops on the shelf,0,95,71.95,84.10000000000001,0,97,71.95,84.10000000000001
+1374,failure,smolvla,482,Put the eye drops on the shelf,0,95,84.10000000000001,108.20000000000002,0,97,84.10000000000001,108.20000000000002
+1377,successful,smolvla,157,Put the eye drops on the shelf,0,95,141.60000000000002,149.45000000000002,0,97,141.60000000000002,149.45000000000002
+1386,failure,smolvla,482,Put the eye drops on the shelf,0,95,322.15,346.25,0,97,322.15,346.25
+1387,successful,smolvla,157,Put the eye drops on the shelf,0,95,346.25,354.1,0,97,346.25,354.1
+1388,successful,smolvla,174,Put the eye drops on the shelf,0,95,354.1,362.8,0,97,354.1,362.8
+1400,failure,molmoact2,406,Put the eye drops on the shelf,0,97,0.0,20.3,0,99,0.0,20.3
+1404,failure,molmoact2,420,Put the eye drops on the shelf,0,97,84.4,105.4,0,99,84.4,105.4
+1419,failure,molmoact2,421,Put the eye drops on the shelf,0,97,399.6,420.65000000000003,0,99,399.6,420.65000000000003
+1421,failure,molmoact2,421,Put the eye drops on the shelf,0,97,441.70000000000005,462.75000000000006,0,99,441.70000000000005,462.75000000000006
+1422,failure,molmoact2,427,Put the eye drops on the shelf,0,97,462.75000000000006,484.1000000000001,0,99,462.75000000000006,484.1000000000001
+1432,failure,molmoact2,422,Put the eye drops on the shelf,0,99,35.7,56.800000000000004,0,101,35.7,56.800000000000004
+1435,successful,molmoact2,185,Put the eye drops on the shelf,0,99,87.20000000000002,96.45000000000002,0,101,87.20000000000002,96.45000000000002
+1443,successful,molmoact2,180,Put the eye drops on the shelf,0,100,20.1,29.1,0,102,20.1,29.1
+1444,successful,molmoact2,170,Put the eye drops on the shelf,0,100,29.700000000000003,38.2,0,102,29.700000000000003,38.2
+1446,successful,molmoact2,170,Put the eye drops on the shelf,0,100,59.4,67.9,0,102,59.4,67.9
+1451,successful,molmoact2,170,Put the eye drops on the shelf,0,100,130.25,138.75,0,102,130.25,138.75
+1456,successful,molmoact2,180,Put the eye drops on the shelf,0,100,216.45000000000002,225.45000000000002,0,102,216.45000000000002,225.45000000000002
+1460,successful,grootn1.7,130,Put the eye drops on the shelf,0,101,0.0,6.5,0,103,0.0,6.5
+1461,failure,grootn1.7,369,Put the eye drops on the shelf,0,101,6.5,24.95,0,103,6.5,24.95
+1462,successful,grootn1.7,146,Put the eye drops on the shelf,0,101,24.95,32.25,0,103,24.95,32.25
+1463,successful,grootn1.7,160,Put the eye drops on the shelf,0,101,32.25,40.25,0,103,32.25,40.25
+1464,successful,grootn1.7,244,Put the eye drops on the shelf,0,101,40.25,52.45,0,103,40.25,52.45
+1465,failure,grootn1.7,205,Put the eye drops on the shelf,0,101,52.45,62.7,0,103,52.45,62.7
+1470,successful,grootn1.7,204,Put the eye drops on the shelf,0,101,125.25,135.45,0,103,125.25,135.45
+1471,successful,grootn1.7,161,Put the eye drops on the shelf,0,101,138.9,146.95000000000002,0,103,138.9,146.95000000000002
+1473,successful,grootn1.7,145,Put the eye drops on the shelf,0,101,165.20000000000002,172.45000000000002,0,103,165.20000000000002,172.45000000000002
+1476,successful,grootn1.7,187,Put the eye drops on the shelf,0,101,208.50000000000003,217.85000000000002,0,103,208.50000000000003,217.85000000000002
+1485,failure,grootn1.7,365,Put the eye drops on the shelf,0,101,352.90000000000003,371.15000000000003,0,103,352.90000000000003,371.15000000000003
+1488,successful,grootn1.7,147,Put the eye drops on the shelf,0,101,405.95,413.3,0,104,34.8,42.15
+1491,successful,pi0,181,Put the eye drops on the shelf,0,102,24.3,33.35,0,105,24.3,33.35
+1492,failure,pi0,397,Put the eye drops on the shelf,0,102,33.35,53.2,0,105,33.35,53.2
+1497,successful,pi0,176,Put the eye drops on the shelf,0,102,112.64999999999999,121.44999999999999,0,105,112.64999999999999,121.44999999999999
+1500,successful,pi0,414,Put the eye drops on the shelf,0,102,153.54999999999998,174.24999999999997,0,105,153.54999999999998,174.24999999999997
+1502,successful,pi0,245,Put the eye drops on the shelf,0,102,183.94999999999996,196.19999999999996,0,105,183.94999999999996,196.19999999999996
+1505,successful,pi0,168,Put the eye drops on the shelf,0,102,235.94999999999996,244.34999999999997,0,105,235.94999999999996,244.34999999999997
+1506,successful,pi0,182,Put the eye drops on the shelf,0,102,244.34999999999997,253.44999999999996,0,105,244.34999999999997,253.44999999999996
+1508,successful,pi0,178,Put the eye drops on the shelf,0,102,263.24999999999994,272.1499999999999,0,105,263.24999999999994,272.1499999999999
+1509,successful,pi0,175,Put the eye drops on the shelf,0,102,272.1499999999999,280.8999999999999,0,105,272.1499999999999,280.8999999999999
+1510,failure,pi0,283,Put the eye drops on the shelf,0,102,280.8999999999999,295.0499999999999,0,105,280.8999999999999,295.0499999999999
+1512,successful,pi0,392,Put the eye drops on the shelf,0,102,315.6499999999999,335.24999999999994,0,105,315.6499999999999,335.24999999999994
+1513,successful,pi0,196,Put the eye drops on the shelf,0,102,335.24999999999994,345.04999999999995,0,105,335.24999999999994,345.04999999999995
+1521,successful,pi0.5,300,Put the eye drops on the shelf,0,103,48.1,63.1,0,107,48.1,63.1
+1522,successful,pi0.5,189,Put the eye drops on the shelf,0,103,70.7,80.15,0,107,70.7,80.15
+1523,successful,pi0.5,200,Put the eye drops on the shelf,0,103,80.15,90.15,0,107,80.15,90.15
+1527,successful,pi0.5,203,Put the eye drops on the shelf,0,103,125.70000000000002,135.85000000000002,0,107,125.70000000000002,135.85000000000002
+1530,failure,pi0.5,479,Put the eye drops on the shelf,0,103,171.0,194.95,0,107,171.0,194.95
+1532,successful,pi0.5,170,Put the eye drops on the shelf,0,103,218.79999999999998,227.29999999999998,0,107,218.79999999999998,227.29999999999998
+1535,successful,pi0.5,163,Put the eye drops on the shelf,0,104,8.2,16.35,0,108,8.2,16.35
+1537,successful,pi0.5,160,Put the eye drops on the shelf,0,104,31.55,39.55,0,108,31.55,39.55
+1546,successful,pi0.5,347,Put the eye drops on the shelf,0,104,146.4,163.75,0,108,146.4,163.75
+1599,successful,diffusion,164,Put the eye drops into the basket,0,106,0.0,8.2,0,110,0.0,8.2
+1602,failure,diffusion,412,Put the eye drops into the basket,0,106,53.099999999999994,73.69999999999999,0,110,53.099999999999994,73.69999999999999
+1604,successful,diffusion,161,Put the eye drops into the basket,0,106,95.35,103.39999999999999,0,110,95.35,103.39999999999999
+1609,successful,diffusion,178,Put the eye drops into the basket,0,106,163.3,172.20000000000002,0,110,163.3,172.20000000000002
+1610,successful,diffusion,187,Put the eye drops into the basket,0,106,172.20000000000002,181.55,0,110,172.20000000000002,181.55
+1611,successful,diffusion,132,Put the eye drops into the basket,0,106,181.55,188.15,0,110,181.55,188.15
+1626,successful,diffusion,175,Put the eye drops into the basket,0,106,448.8,457.55,0,110,448.8,457.55
+1631,successful,act,194,Put the eye drops into the basket,0,107,50.3,60.0,0,111,50.3,60.0
+1632,successful,act,119,Put the eye drops into the basket,0,107,60.0,65.95,0,111,60.0,65.95
+1638,successful,act,111,Put the eye drops into the basket,0,107,147.50000000000003,153.05000000000004,0,111,147.50000000000003,153.05000000000004
+1641,successful,act,185,Put the eye drops into the basket,0,107,204.70000000000005,213.95000000000005,0,111,204.70000000000005,213.95000000000005
+1648,failure,act,898,Put the eye drops into the basket,0,107,370.35,415.25,0,111,370.35,415.25
+1650,failure,act,887,Put the eye drops into the basket,0,107,422.35,466.70000000000005,0,111,422.35,466.70000000000005
+1652,successful,act,136,Put the eye drops into the basket,0,107,511.20000000000005,518.0,0,111,511.20000000000005,518.0
+1656,successful,act,141,Put the eye drops into the basket,0,108,44.7,51.75,0,111,614.85,621.9
+1665,failure,smolvla,483,Put the eye drops into the basket,0,109,121.65,145.8,0,113,121.65,145.8
+1668,failure,smolvla,479,Put the eye drops into the basket,0,109,193.8,217.75,0,113,193.8,217.75
+1674,successful,smolvla,146,Put the eye drops into the basket,0,109,321.55,328.85,0,113,321.55,328.85
+1678,successful,smolvla,140,Put the eye drops into the basket,0,109,365.05,372.05,0,113,365.05,372.05
+1681,failure,smolvla,484,Put the eye drops into the basket,0,109,412.35,436.55,0,113,412.35,436.55
+1687,failure,smolvla,475,Put the eye drops into the basket,0,109,538.6,562.35,0,113,538.6,562.35
+1688,failure,smolvla,485,Put the eye drops into the basket,0,110,0.0,24.25,0,114,0.0,24.25
+1701,failure,molmoact2,440,Put the eye drops into the basket,0,111,252.2,274.2,0,115,252.2,274.2
+1706,failure,molmoact2,432,Put the eye drops into the basket,0,111,361.7,383.3,0,115,361.7,383.3
+1708,failure,molmoact2,445,Put the eye drops into the basket,0,111,405.35,427.6,0,115,405.35,427.6
+1725,successful,molmoact2,148,Put the eye drops into the basket,0,113,74.15,81.55000000000001,0,117,74.15,81.55000000000001
+1726,successful,molmoact2,150,Put the eye drops into the basket,0,113,81.55000000000001,89.05000000000001,0,117,81.55000000000001,89.05000000000001
+1728,successful,molmoact2,173,Put the eye drops into the basket,0,113,98.35000000000002,107.00000000000003,0,117,98.35000000000002,107.00000000000003
+1732,successful,molmoact2,137,Put the eye drops into the basket,0,113,156.30000000000004,163.15000000000003,0,117,156.30000000000004,163.15000000000003
+1733,successful,molmoact2,135,Put the eye drops into the basket,0,113,163.15000000000003,169.90000000000003,0,117,163.15000000000003,169.90000000000003
+1736,successful,molmoact2,392,Put the eye drops into the basket,0,113,212.60000000000005,232.20000000000005,0,117,212.60000000000005,232.20000000000005
+1745,failure,molmoact2,448,Put the eye drops into the basket,0,113,355.55,377.95,0,117,355.55,377.95
+1751,successful,grootn1.7,140,Put the eye drops into the basket,0,114,22.65,29.65,0,118,22.65,29.65
+1757,successful,grootn1.7,140,Put the eye drops into the basket,0,114,87.35,94.35,0,118,87.35,94.35
+1760,successful,grootn1.7,140,Put the eye drops into the basket,0,114,117.39999999999999,124.39999999999999,0,118,117.39999999999999,124.39999999999999
+1762,successful,grootn1.7,148,Put the eye drops into the basket,0,114,143.89999999999998,151.29999999999998,0,118,143.89999999999998,151.29999999999998
+1767,successful,grootn1.7,300,Put the eye drops into the basket,0,115,50.75,65.75,0,119,50.75,65.75
+1770,successful,grootn1.7,170,Put the eye drops into the basket,0,115,105.95,114.45,0,119,105.95,114.45
+1771,successful,grootn1.7,140,Put the eye drops into the basket,0,115,116.65,123.65,0,119,116.65,123.65
+1781,successful,pi0,296,Put the eye drops into the basket,0,116,15.100000000000001,29.900000000000002,0,120,15.100000000000001,29.900000000000002
+1787,successful,pi0,232,Put the eye drops into the basket,0,116,99.80000000000001,111.4,0,120,99.80000000000001,111.4
+1789,successful,pi0,179,Put the eye drops into the basket,0,116,119.75,128.7,0,120,119.75,128.7
+1790,successful,pi0,156,Put the eye drops into the basket,0,116,128.7,136.5,0,120,128.7,136.5
+1799,failure,pi0,477,Put the eye drops into the basket,0,117,55.35,79.2,0,121,55.35,79.2
+1804,successful,pi0,151,Put the eye drops into the basket,0,117,147.95,155.5,0,121,147.95,155.5
+1806,successful,pi0,204,Put the eye drops into the basket,0,117,163.6,173.79999999999998,0,121,163.6,173.79999999999998
+1807,successful,pi0,170,Put the eye drops into the basket,0,117,173.79999999999998,182.29999999999998,0,121,173.79999999999998,182.29999999999998
+1809,successful,pi0.5,137,Put the eye drops into the basket,0,118,0.0,6.85,0,122,0.0,6.85
+1816,successful,pi0.5,144,Put the eye drops into the basket,0,118,66.35,73.55,0,122,66.35,73.55
+1818,successful,pi0.5,160,Put the eye drops into the basket,0,118,85.6,93.6,0,122,85.6,93.6
+1820,successful,pi0.5,156,Put the eye drops into the basket,0,118,103.6,111.39999999999999,0,122,103.6,111.39999999999999
+1821,successful,pi0.5,474,Put the eye drops into the basket,0,118,111.39999999999999,135.1,0,122,111.39999999999999,135.1
+1822,successful,pi0.5,160,Put the eye drops into the basket,0,118,135.1,143.1,0,122,135.1,143.1
+1825,failure,pi0.5,480,Put the eye drops into the basket,0,119,24.1,48.1,0,123,24.1,48.1
+1828,failure,pi0.5,481,Put the eye drops into the basket,0,119,76.5,100.55,0,123,76.5,100.55
+1830,successful,pi0.5,140,Put the eye drops into the basket,0,119,108.3,115.3,0,123,108.3,115.3
+1836,failure,pi0.5,471,Put the eye drops into the basket,0,119,211.2,234.75,0,123,211.2,234.75
+1890,failure,diffusion,925,Push the Displayport cable into the cable holder on the white block,0,123,45.95,92.2,0,127,45.95,92.2
+1897,failure,diffusion,849,Push the Displayport cable into the cable holder on the white block,0,123,354.3,396.75,0,127,354.3,396.75
+1898,failure,diffusion,885,Push the Displayport cable into the cable holder on the white block,0,123,396.75,441.0,0,127,396.75,441.0
+1899,failure,diffusion,891,Push the Displayport cable into the cable holder on the white block,0,123,441.0,485.55,0,127,441.0,485.55
+1906,failure,diffusion,927,Push the Displayport cable into the cable holder on the white block,0,125,93.3,139.65,0,129,93.3,139.65
+1910,failure,diffusion,907,Push the Displayport cable into the cable holder on the white block,0,125,279.05,324.40000000000003,0,129,279.05,324.40000000000003
+1920,failure,act,956,Push the Displayport cable into the cable holder on the white block,0,127,48.85,96.65,0,131,48.85,96.65
+1938,failure,act,970,Push the Displayport cable into the cable holder on the white block,0,129,195.25,243.75,0,133,195.25,243.75
+1955,failure,act,996,Push the Displayport cable into the cable holder on the white block,0,131,296.6,346.40000000000003,0,135,296.6,346.40000000000003
+1956,failure,act,993,Push the Displayport cable into the cable holder on the white block,0,131,346.40000000000003,396.05,0,135,346.40000000000003,396.05
+1958,failure,act,994,Push the Displayport cable into the cable holder on the white block,0,131,445.7,495.4,0,135,445.7,495.4
+1961,failure,act,991,Push the Displayport cable into the cable holder on the white block,0,132,99.25,148.8,0,136,49.6,99.15
+1968,failure,act,475,Push the Displayport cable into the cable holder on the white block,0,132,446.40000000000003,470.15000000000003,0,136,396.75,420.5
+1984,failure,smolvla,867,Push the Displayport cable into the cable holder on the white block,0,134,217.6,260.95,0,138,217.6,260.95
+1994,failure,smolvla,874,Push the Displayport cable into the cable holder on the white block,0,135,129.2,172.89999999999998,0,139,0.0,43.7
+1997,failure,smolvla,872,Push the Displayport cable into the cable holder on the white block,0,135,259.59999999999997,303.2,0,139,130.4,174.0
+2009,failure,molmoact2,432,Push the Displayport cable into the cable holder on the white block,0,137,0.0,21.6,0,141,0.0,21.6
+2027,failure,molmoact2,85,Push the Displayport cable into the cable holder on the white block,0,137,365.74999999999994,369.99999999999994,0,141,365.74999999999994,369.99999999999994
+2056,failure,molmoact2,841,Push the Displayport cable into the cable holder on the white block,0,140,158.4,200.45,0,142,651.9,693.9499999999999
+2065,failure,molmoact2,1015,Push the Displayport cable into the cable holder on the white block,0,141,0.0,50.75,0,143,163.7,214.45
+2066,failure,molmoact2,1012,Push the Displayport cable into the cable holder on the white block,0,141,50.75,101.35,0,143,214.45,265.05
+2073,failure,grootn1.7,897,Push the Displayport cable into the cable holder on the white block,0,142,176.95000000000002,221.8,0,144,176.95000000000002,221.8
+2087,failure,grootn1.7,901,Push the Displayport cable into the cable holder on the white block,0,143,221.90000000000003,266.95000000000005,0,145,266.05,311.1
+2105,failure,pi0,1156,Push the Displayport cable into the cable holder on the white block,0,145,339.84999999999997,397.65,0,148,0.0,57.8
+2110,failure,pi0,1162,Push the Displayport cable into the cable holder on the white block,0,147,58.1,116.2,0,149,58.1,116.2
+2114,failure,pi0,1166,Push the Displayport cable into the cable holder on the white block,0,147,289.5,347.8,0,149,289.5,347.8
+2118,failure,pi0,1166,Push the Displayport cable into the cable holder on the white block,0,148,0.0,58.3,0,150,152.85,211.14999999999998
+2127,failure,pi0,1166,Push the Displayport cable into the cable holder on the white block,0,148,415.95,474.25,0,151,211.8,270.1
+2130,failure,pi0.5,1152,Push the Displayport cable into the cable holder on the white block,0,150,57.85,115.45,0,152,57.85,115.45
+2140,failure,pi0.5,1057,Push the Displayport cable into the cable holder on the white block,0,151,210.3,263.15000000000003,0,153,210.3,263.15000000000003
+2148,failure,pi0.5,1042,Push the Displayport cable into the cable holder on the white block,0,152,211.15,263.25,0,154,211.15,263.25
+2209,failure,diffusion,684,Remove the power cable from cable holder,0,162,0.0,34.2,0,164,0.0,34.2
+2211,failure,diffusion,702,Remove the power cable from cable holder,0,162,68.35,103.44999999999999,0,164,68.35,103.44999999999999
+2225,failure,diffusion,686,Remove the power cable from cable holder,0,163,34.6,68.9,0,165,34.6,68.9
+2230,failure,diffusion,565,Remove the power cable from cable holder,0,163,204.25,232.5,0,165,204.25,232.5
+2239,successful,act,123,Remove the power cable from cable holder,0,164,0.0,6.15,0,166,0.0,6.15
+2240,successful,act,107,Remove the power cable from cable holder,0,164,6.15,11.5,0,166,6.15,11.5
+2241,successful,act,116,Remove the power cable from cable holder,0,164,11.5,17.3,0,166,11.5,17.3
+2246,successful,act,140,Remove the power cable from cable holder,0,164,63.85000000000001,70.85000000000001,0,166,63.85000000000001,70.85000000000001
+2250,successful,act,179,Remove the power cable from cable holder,0,164,93.8,102.75,0,166,93.8,102.75
+2251,successful,act,125,Remove the power cable from cable holder,0,164,102.75,109.0,0,166,102.75,109.0
+2255,successful,act,170,Remove the power cable from cable holder,0,164,137.05,145.55,0,166,137.05,145.55
+2261,failure,act,487,Remove the power cable from cable holder,0,164,269.65000000000003,294.00000000000006,0,166,269.65000000000003,294.00000000000006
+2266,successful,act,361,Remove the power cable from cable holder,0,164,376.80000000000007,394.8500000000001,0,166,376.80000000000007,394.8500000000001
+2271,failure,smolvla,779,Remove the power cable from cable holder,0,165,77.7,116.65,0,167,77.7,116.65
+2276,successful,smolvla,162,Remove the power cable from cable holder,0,165,246.35000000000002,254.45000000000002,0,167,246.35000000000002,254.45000000000002
+2277,successful,smolvla,160,Remove the power cable from cable holder,0,165,254.45000000000002,262.45000000000005,0,167,254.45000000000002,262.45000000000005
+2279,successful,smolvla,206,Remove the power cable from cable holder,0,165,273.05,283.35,0,167,273.05,283.35
+2282,failure,smolvla,775,Remove the power cable from cable holder,0,165,361.05,399.8,0,167,361.05,399.8
+2290,failure,smolvla,775,Remove the power cable from cable holder,0,166,125.80000000000001,164.55,0,168,0.0,38.75
+2297,successful,smolvla,180,Remove the power cable from cable holder,0,166,374.9,383.9,0,168,249.09999999999997,258.09999999999997
+2299,failure,molmoact2,421,Remove the power cable from cable holder,0,167,0.0,21.05,0,169,0.0,21.05
+2304,successful,molmoact2,342,Remove the power cable from cable holder,0,167,99.55,116.65,0,169,99.55,116.65
+2309,successful,molmoact2,180,Remove the power cable from cable holder,0,167,186.80000000000004,195.80000000000004,0,169,186.80000000000004,195.80000000000004
+2314,successful,molmoact2,224,Remove the power cable from cable holder,0,167,249.4,260.6,0,169,249.4,260.6
+2316,failure,molmoact2,409,Remove the power cable from cable holder,0,167,281.05,301.5,0,169,281.05,301.5
+2318,successful,molmoact2,207,Remove the power cable from cable holder,0,167,322.1,332.45000000000005,0,169,322.1,332.45000000000005
+2320,failure,molmoact2,411,Remove the power cable from cable holder,0,167,353.50000000000006,374.05000000000007,0,169,353.50000000000006,374.05000000000007
+2322,successful,molmoact2,164,Remove the power cable from cable holder,0,167,383.1000000000001,391.30000000000007,0,169,383.1000000000001,391.30000000000007
+2323,failure,molmoact2,397,Remove the power cable from cable holder,0,167,393.50000000000006,413.3500000000001,0,169,393.50000000000006,413.3500000000001
+2325,failure,molmoact2,412,Remove the power cable from cable holder,0,167,433.4000000000001,454.0000000000001,0,169,433.4000000000001,454.0000000000001
+2328,failure,molmoact2,391,Remove the power cable from cable holder,0,167,495.4000000000001,514.95,0,169,495.4000000000001,514.95
+2342,successful,molmoact2,186,Remove the power cable from cable holder,0,168,243.60000000000002,252.90000000000003,0,170,243.60000000000002,252.90000000000003
+2343,failure,molmoact2,449,Remove the power cable from cable holder,0,168,252.90000000000003,275.35,0,170,252.90000000000003,275.35
+2346,failure,molmoact2,419,Remove the power cable from cable holder,0,168,309.95000000000005,330.90000000000003,0,170,309.95000000000005,330.90000000000003
+2363,successful,grootn1.7,296,Remove the power cable from cable holder,0,170,53.099999999999994,67.89999999999999,0,172,53.099999999999994,67.89999999999999
+2367,successful,grootn1.7,260,Remove the power cable from cable holder,0,170,122.29999999999998,135.29999999999998,0,172,122.29999999999998,135.29999999999998
+2375,failure,grootn1.7,377,Remove the power cable from cable holder,0,170,266.34999999999997,285.2,0,172,266.34999999999997,285.2
+2379,successful,grootn1.7,380,Remove the power cable from cable holder,0,170,342.25,361.25,0,173,0.0,19.0
+2380,successful,grootn1.7,250,Remove the power cable from cable holder,0,170,361.25,373.75,0,173,19.0,31.5
+2386,successful,grootn1.7,391,Remove the power cable from cable holder,0,170,476.49999999999994,496.04999999999995,0,173,134.25,153.8
+2389,successful,pi0,477,Remove the power cable from cable holder,0,171,0.0,23.85,0,174,0.0,23.85
+2391,successful,pi0,482,Remove the power cable from cable holder,0,171,47.0,71.1,0,174,47.0,71.1
+2397,successful,pi0,210,Remove the power cable from cable holder,0,171,173.0,183.5,0,174,173.0,183.5
+2400,successful,pi0,481,Remove the power cable from cable holder,0,171,231.20000000000002,255.25000000000003,0,174,231.20000000000002,255.25000000000003
+2403,successful,pi0,200,Remove the power cable from cable holder,0,171,289.95000000000005,299.95000000000005,0,174,289.95000000000005,299.95000000000005
+2407,successful,pi0,200,Remove the power cable from cable holder,0,172,57.75,67.75,0,175,57.75,67.75
+2412,failure,pi0,480,Remove the power cable from cable holder,0,172,151.4,175.4,0,175,151.4,175.4
+2413,failure,pi0,473,Remove the power cable from cable holder,0,172,175.4,199.05,0,175,175.4,199.05
+2415,failure,pi0,478,Remove the power cable from cable holder,0,172,218.75,242.65,0,175,218.75,242.65
+2416,successful,pi0,167,Remove the power cable from cable holder,0,172,242.65,251.0,0,175,242.65,251.0
+2422,successful,pi0.5,310,Remove the power cable from cable holder,0,174,36.3,51.8,0,177,36.3,51.8
+2429,successful,pi0.5,330,Remove the power cable from cable holder,0,174,176.0,192.5,0,177,176.0,192.5
+2431,successful,pi0.5,283,Remove the power cable from cable holder,0,174,219.64999999999998,233.79999999999998,0,177,219.64999999999998,233.79999999999998
+2433,successful,pi0.5,224,Remove the power cable from cable holder,0,174,244.7,255.89999999999998,0,177,244.7,255.89999999999998
+2435,successful,pi0.5,233,Remove the power cable from cable holder,0,175,10.85,22.5,0,178,10.85,22.5
+2436,successful,pi0.5,173,Remove the power cable from cable holder,0,175,22.5,31.15,0,178,22.5,31.15
+2441,successful,pi0.5,259,Remove the power cable from cable holder,0,175,124.6,137.54999999999998,0,178,124.6,137.54999999999998
+2444,successful,pi0.5,194,Remove the power cable from cable holder,0,175,157.15,166.85,0,178,157.15,166.85
+2447,successful,pi0.5,194,Remove the power cable from cable holder,0,175,201.9,211.6,0,178,201.9,211.6

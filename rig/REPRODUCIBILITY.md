@@ -65,3 +65,12 @@ was contradicted. GPU time used: about 5.5 h.
 - **Larger GPU:** flora-rewarder (≥ 80 GB), robojepa gate A (A100), Robometer scoring (≥ 48 GB).
 - **Private checkpoints:** act-vlacpp-port, vla-jepa, vla-jepa-rope-compat.
 - **The arm (L2):** three-policies, smolvla, vla-jepa-surprise-robot-day.
+
+## Addendum, 2026-12-04: the 16 folders added since 2026-11-10
+
+Every post folder now has `scripts/` where its numbers came from a script, `l0_check.py`, `REPRODUCE.md` and `env/`.
+L0 was run in the published container `ghcr.io/ravediamond/lerobot-jetson:public`: **51 / 51 PASS** (all post folders,
+including the 16 new ones). L1, cold, on the Orin NX: `2026-11-15-paper-vs-hardware-adaptive-chunking-entropy` is
+**REPRO** (68 chunks, partial Spearman 0.045746517236273786, identical to `expected/result.json`; H1 stays `fail`).
+The other new folders state their L1 cause (MAXN power mode, rented GPU, arm, or an unpublished image) in their own
+`REPRODUCE.md`; none was rerun here. The world-model layer is `rig/w1/Dockerfile` (image tag `:w1`, not yet pushed).

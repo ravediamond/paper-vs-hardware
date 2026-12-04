@@ -2,8 +2,9 @@
 bootstrap 95% CI (2000 resamples, seed 0). Pairing: the same 50 start-goal pairs per seed for every method, so each
 resample draws episode indices with replacement within each seed (one draw shared by both methods) and averages the
 per-seed differences over the 3 seeds. Anything marked exploratory was not pre-registered."""
-import json, numpy as np
-R = "projects/optta/results/"
+import json, sys, numpy as np
+from pathlib import Path
+R = str(Path(__file__).resolve().parent.parent / "expected" / "h2") + "/"
 PAPER = dict(frozen=118, adajepa=141, optta=163, optta30=165)
 def load(m, s): return json.load(open(f"{R}h2_{m}_s{s}.json"))["episodes"]
 succ = {m: np.array([[e["success"] for e in load(m, s)] for s in range(3)], float) for m in ("frozen", "adajepa", "optta")}
@@ -42,4 +43,4 @@ out["H1"]["optta30"] = dict(ms=round(v[0]), adapt_ms=round(v[1]), ratio_vs_paper
 out["H1"]["optta_update_alone_ms"] = out["H1"]["optta"]["adapt_ms_per_seed"]
 out["H1"]["optta_update_over_1s"] = bool(max(out["H1"]["optta_update_alone_ms"]) > 1000)
 out["H1"]["note"] = "25 W quiet profile, FP32 TF32 off, Orin NX, not the paper's RTX PRO 6000; frozen s0 CEM (3596 ms) is 2.5x the other 8 runs (about 1.4 s) and is flagged as an unexplained outlier (the pilot also saw 3.6 s); median of seeds used."
-json.dump(out, open(R + "summary.json", "w"), indent=1); print(json.dumps(out, indent=1))
+json.dump(out, open(sys.argv[1], "w"), indent=1) if len(sys.argv) > 1 else print(json.dumps(out, indent=1))
